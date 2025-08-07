@@ -27,7 +27,7 @@ while is_modal_present == False:
         is_modal_present = True
     except ElementNotInteractableException:
       continue
-  except ElementClickInterceptedException :
+  except ElementClickInterceptedException:
     continue
 
 time.sleep(8)
