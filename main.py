@@ -22,12 +22,11 @@ while is_modal_present == False:
 
       if "display: inline-block" in clicker_style_display:
         clicker_element.click()
-        print('a')
       else:
         is_modal_present = True
     except ElementNotInteractableException:
       continue
-  except ElementClickInterceptedException :
+  except ElementClickInterceptedException:
     continue
 
 time.sleep(8)
